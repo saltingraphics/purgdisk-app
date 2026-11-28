@@ -4,7 +4,7 @@
 <p align="center"><b>Limpeza segura para Mac.</b> Encontra o espaço escondido e libera sem quebrar nada.<br>
 <i>Safe cleanup for Mac. Finds hidden disk hogs and frees space without breaking anything.</i></p>
 
-<p align="center"><a href="../../releases/latest"><b>⬇️ Baixar o PurgDisk (.pkg)</b></a></p>
+<p align="center"><a href="https://github.com/saltingraphics/purgdisk-app/releases/latest/download/PurgDisk-Mac.pkg"><b>⬇️ Baixar o PurgDisk (última versão)</b></a><br><sub><a href="../../releases">Todas as versões</a></sub></p>
 
 ---
 
@@ -28,7 +28,7 @@ O macOS e os apps vão acumulando gigas de arquivos que você nem sabe onde est�
 - **Leve:** cerca de 60 MB de memória e sai por completo quando você fecha a janela.
 
 ## Instalar
-1. Baixe o `PurgDisk-1.0-Mac.pkg` em [Releases](../../releases/latest) e dê dois cliques.
+1. [Baixe o PurgDisk](https://github.com/saltingraphics/purgdisk-app/releases/latest/download/PurgDisk-Mac.pkg) e dê dois cliques. Versões anteriores ficam em [Releases](../../releases).
 2. Na primeira vez, o macOS avisa que o app não é da App Store. Vá em **Ajustes do Sistema › Privacidade e Segurança** e clique em **Abrir Mesmo Assim**.
 3. Requer macOS 14 (Sonoma) ou mais novo. Apple Silicon e Intel.
 
